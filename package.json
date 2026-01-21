@@ -1,0 +1,31 @@
+{
+  "name": "convertisseur-3d",
+  "version": "1.0.0",
+  "description": "Convertisseur de formats 3D professionnel en ligne",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8000 -o",
+    "dev": "npx live-server --port=8000",
+    "deploy": "echo 'Prêt pour le déploiement sur Netlify/Vercel'"
+  },
+  "keywords": [
+    "3d",
+    "converter",
+    "stl",
+    "obj",
+    "gltf",
+    "glb",
+    "fbx",
+    "three.js",
+    "3d-modeling"
+  ],
+  "author": "Votre Nom",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/votre-username/convertisseur-3d.git"
+  },
+  "homepage": "https://github.com/votre-username/convertisseur-3d#readme",
+  "dependencies": {},
+  "devDependencies": {}
+}

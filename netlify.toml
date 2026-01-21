@@ -1,0 +1,14 @@
+[build]
+  publish = "."
+  command = "echo 'No build required'"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[dev]
+  command = "npx http-server -p 8000"
+  port = 8000
+  targetPort = 8000
+  autoLaunch = true
